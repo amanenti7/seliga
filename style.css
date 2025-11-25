@@ -1,0 +1,23 @@
+/* Banner da página inicial */
+.banner {
+    height: 60vh;
+    background: url("imagens/banner.jpg") center/cover no-repeat;
+}
+
+/* Cor personalizada nos títulos */
+h2 {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/* Efeito hover nos cards */
+.card:hover {
+    transform: scale(1.03);
+    transition: .3s ease;
+}
+
+/* Navbar ativa */
+.nav-link.active {
+    font-weight: bold;
+    color: #0d6efd !important;
+}
